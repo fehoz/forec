@@ -1,0 +1,5 @@
+{
+  "name": "forec",
+  "version": "0.1.0",
+  "description": "forec: compact cron utility for jitter calc (typescript)"
+}
